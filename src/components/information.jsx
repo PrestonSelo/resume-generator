@@ -1,12 +1,22 @@
-export default function information(){
-    return (
-        <header class="information">
-            <h1>{myNmae}</h1>
-            {/* this section will be able to add n contact details */}
-            <ul>
-                <li>For now</li>
-            </ul>
+export default function Information({info, setInfo}) {
 
-        </header>
-    )
+	const handleInformation = (e) => {
+		infoType = e.target.name;
+		infoValue = e.target.value;
+
+		setInformation({ ...information, infoType: infoValue });
+	};
+
+	return (
+		<div class="information-input">
+			<label>
+				Full Name:{" "}
+				<input
+					name="name"
+					value={info.name}
+					onChange={handleInformation}
+				/>
+			</label>
+		</div>
+	);
 }
