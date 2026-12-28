@@ -4,10 +4,16 @@
 	grid-column: 1 / 2;
 	justify-content: center;
 	background-color: pink;
+	padding: 30px;
 }
 
 .information-inputs label {
-    display: flex;
-    justify-content: ;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin: 10px;
 }
 
+.information-inputs input {
+	width: 80%;
+}
