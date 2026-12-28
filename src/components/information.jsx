@@ -1,4 +1,4 @@
-import "./information.css";
+import "./styles/information.css";
 
 export default function Information({ info, setInfo }) {
 	const handleInformation = (e) => {

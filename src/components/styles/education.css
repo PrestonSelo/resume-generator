@@ -1,19 +1,18 @@
-.information-inputs {
+.education-inputs {
 	display: flex;
 	flex-direction: column;
-	grid-column: 1 / 2;
 	justify-content: center;
-	background-color: pink;
+	background-color: brown;
 	padding: 30px;
+	gap: 15px;
 }
 
-.information-inputs label {
+.education-inputs label {
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
-	margin: 10px;
 }
 
-.information-inputs input {
+.education-inputs input {
 	width: 80%;
 }

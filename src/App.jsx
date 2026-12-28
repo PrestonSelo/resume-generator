@@ -1,8 +1,9 @@
 import { useState } from "react";
-import Information from "./components/information.jsx";
+import Education from "./components/education.jsx";
 // import Experience from "./components/experience.jsx";
-// import Education from "./components/education.jsx";
-import "./App.css";
+import Information from "./components/information.jsx";
+
+import "./components/styles/App.css";
 
 const emptyInformation = {
 	name: "",
@@ -12,14 +13,28 @@ const emptyInformation = {
 	website: "",
 };
 
+const emptyEducation = {
+	school: "",
+	major: "",
+	minor: "",
+	start: "",
+	end: "",
+	city: "",
+	province: "",
+};
+
 export default function App() {
 	const [information, setInformation] = useState(emptyInformation);
+	const [education, setEducation] = useState(emptyEducation);
 
 	return (
 		<div className="app">
-			<Information info={information} setInfo={setInformation}>
-				{" "}
-			</Information>
+			<div className="input-area">
+				<Information info={information} setInfo={setInformation}></Information>
+				<Education edu={education} setEdu={setEducation}>
+					{" "}
+				</Education>
+			</div>
 		</div>
 	);
 }

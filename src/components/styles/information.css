@@ -1,0 +1,18 @@
+.information-inputs {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	background-color: pink;
+	padding: 30px;
+	gap: 15px;
+}
+
+.information-inputs label {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.information-inputs input {
+	width: 80%;
+}

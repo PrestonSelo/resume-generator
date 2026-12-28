@@ -1,0 +1,10 @@
+.app {
+	display: grid;
+	grid-template-columns: 1fr 2fr;
+}
+
+.input-area {
+	display: flex;
+	flex-direction: column;
+	grid-column: 1 / 2;
+}
