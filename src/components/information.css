@@ -1,0 +1,13 @@
+.information-inputs {
+	display: flex;
+	flex-direction: column;
+	grid-column: 1 / 2;
+	justify-content: center;
+	background-color: pink;
+}
+
+.information-inputs label {
+    display: flex;
+    justify-content: ;
+}
+
