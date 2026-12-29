@@ -15,6 +15,14 @@ export default function Education({ edu, setEdu }) {
 				<input name="school" value={edu.school} onChange={handleEducation} />
 			</label>
 			<label>
+				location:{" "}
+				<input
+					name="location"
+					value={edu.location}
+					onChange={handleEducation}
+				/>
+			</label>
+			<label>
 				Major:{" "}
 				<input name="major" value={edu.major} onChange={handleEducation} />
 			</label>
@@ -28,17 +36,6 @@ export default function Education({ edu, setEdu }) {
 			</label>
 			<label>
 				End: <input name="end" value={edu.end} onChange={handleEducation} />
-			</label>
-			<label>
-				City: <input name="city" value={edu.city} onChange={handleEducation} />
-			</label>
-			<label>
-				Province:{" "}
-				<input
-					name="province"
-					value={edu.province}
-					onChange={handleEducation}
-				/>
 			</label>
 		</div>
 	);

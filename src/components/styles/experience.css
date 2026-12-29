@@ -1,0 +1,18 @@
+.experience-inputs {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	background-color: pink;
+	padding: 30px;
+	gap: 15px;
+}
+
+.experience-inputs label {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.experience-inputs input {
+	width: 80%;
+}
